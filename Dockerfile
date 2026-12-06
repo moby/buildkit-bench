@@ -11,7 +11,7 @@ ARG BUILDKIT_VERSION=v0.35.1
 # renovate: datasource=github-releases depName=docker/buildx
 ARG BUILDX_VERSION=v0.39.1
 # renovate: datasource=github-releases depName=distribution/distribution
-ARG REGISTRY_VERSION=v3.1.2
+ARG REGISTRY_VERSION=v3.1.3
 
 # named contexts
 FROM scratch AS buildkit-binaries
