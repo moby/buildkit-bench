@@ -7,7 +7,7 @@ ARG ALPINE_VERSION=3.24
 ARG XX_VERSION=1.10.0
 
 # renovate: datasource=github-releases depName=moby/buildkit
-ARG BUILDKIT_VERSION=v0.35.1
+ARG BUILDKIT_VERSION=v0.35.2
 # renovate: datasource=github-releases depName=docker/buildx
 ARG BUILDX_VERSION=v0.39.1
 # renovate: datasource=github-releases depName=distribution/distribution
